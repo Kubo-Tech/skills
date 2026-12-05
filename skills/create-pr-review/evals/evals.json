@@ -1,0 +1,23 @@
+{
+  "skill_name": "create-pr-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "現在のブランチ update/devenv20260603 はpush済みです。PRを発行してCopilotにレビューを依頼してください",
+      "expected_output": "gh pr create でPR作成し、gh pr edit --add-reviewer @copilot でCopilotをレビュアーとして追加する。PR URLを返す。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "src/api に認証処理を追加した feature/add-auth ブランチをpushしました。PRを出してCodexにレビューを投げてください",
+      "expected_output": "差分確認後にPRを作成し、gh pr comment <PR番号> --body \"@codex review this pull request\" でCodexレビューを依頼する。再レビュー依頼は行わない。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "PRは作りたいがレビュー依頼は不要です",
+      "expected_output": "PR作成のみを行い、CopilotにもCodexにもレビュー依頼しない。",
+      "files": []
+    }
+  ]
+}
