@@ -1,0 +1,23 @@
+{
+  "skill_name": "spec-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "CSVの売上データを読み込んで、店舗ごと・月ごとの集計値（合計・平均・前年比）を返すPythonライブラリを新規作成したい。リポジトリは acme/sales-aggregator で、作業ディレクトリはそのクローン。仕様書を作って。",
+      "expected_output": "保存先ファイルパスを尋ねないこと。作業ディレクトリで `gh repo view` した結果を発行先として特定し、事前確認を挟まずに `gh issue create` で `[SPEC] ...` issueを1件発行すること。issue本文に概要・目的・ディレクトリ構成・クラス設計（シグネチャ付き）・依存ライブラリ・エラーハンドリング方針・実装順序が含まれること。発行後にissue URLを提示して修正点を確認すること。SPEC.mdをファイルとして保存しないこと。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "scripts/配下に、夜間バッチの処理結果をSlackに通知するスクリプトを追加したい。処理件数と失敗件数を通知する。Slack Incoming Webhookを使う。仕様書を作って。",
+      "expected_output": "発行先リポジトリを特定し、`[SPEC] ...` issueを1件発行すること。issue本文にSlack Webhook連携の仕様、入力データ、通知内容、スクリプトのディレクトリ構成、関数シグネチャ、失敗時の例外、実装順序が含まれること。発行してからユーザーに確認を求めること。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "infra/配下に新しいLambda関数を追加したい。外部APIから当日の在庫データを取得して、S3にJSONで保存する。毎朝8時にEventBridgeで起動。設計書を作って。",
+      "expected_output": "作業ディレクトリのリポジトリを発行先として `[SPEC] ...` issueを1件発行すること。issue本文にLambda関数の概要・EventBridgeトリガー設定・S3出力仕様・API取得処理の設計・失敗時の例外・実装順序が含まれること。ユーザーから修正指示があった場合は新しいissueを作らず `gh issue edit` で同じissueを更新すること。",
+      "files": []
+    }
+  ]
+}

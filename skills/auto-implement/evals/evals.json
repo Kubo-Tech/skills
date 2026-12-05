@@ -1,0 +1,23 @@
+{
+  "skill_name": "auto-implement",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "実装計画issue #42 に従って実装を進めてください。PR進行モードはpr-confirm、セルフレビューはcodexでお願いします",
+      "expected_output": "2項目が指定済みであることを確認 → 親issue #42 と `sub_issues` API でサブissue一覧を読み込み、openのうちPR番号が最小のサブissueを対象に特定 → 実装 → 静的解析（ruff→mypy）→ テスト → create-pr-reviewでPR発行（PR本文に `Closes #<サブissue番号>` を記載、レビュー方式は `none`）→ 最新のsolモデルでCodexセルフレビュー → 指摘をPRコメントとして投稿・修正・返信 → `gh pr checks --watch` でCIの完了を確認 → ユーザーへの完了報告（マージはしない）",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "full-autoでログ集計処理の改修を仕様書issueと実装計画issueのとおり全部やって。セルフレビューはworkerで",
+      "expected_output": "2項目が指定済みであることを確認 → SPEC issueと実装計画の親issue・サブissueを `gh issue view` / `sub_issues` API で読み込み → 各サブissueをPR番号順に実装 → 静的解析（ruff→mypy）→ テスト → PR発行 → 作業者セルフレビュー → CIの完了を確認 → 自動マージ → サブissueのチェックボックス更新とクローズ・親issueのPR一覧更新 → 次のサブissueへ繰り返し。SPEC.md / PLAN.md をリポジトリ内に作成しないこと",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "自動実装パイプラインを走らせて",
+      "expected_output": "PR進行モードとセルフレビュー方式が未指定のため、デフォルトの `stack` と `codex` を採用する。実装・ファイル編集・ブランチ操作の前に2項目を宣言し、ユーザーの返答を待たずに作業へ進む",
+      "files": []
+    }
+  ]
+}
