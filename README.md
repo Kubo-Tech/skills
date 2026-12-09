@@ -19,6 +19,8 @@
 | `create-pr-review` | PRを発行し、Copilot・Codexにレビューを依頼する |
 | `pr-description` | PR説明文を作成する |
 | `md-writing` | マークダウンの書式ルール |
+| `sakubun` | 『理科系の作文技術』をもとに、伝わる仕事の文章を書く |
+| `genryo` | 情報量を保ったまま文字数を減らし、冗長さを除く |
 | `get-pr-comments` | PRのレビューコメントを取得する |
 | `fix-pr-comments` | PRのレビューコメントに対応してコミットする |
 
