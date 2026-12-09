@@ -18,6 +18,7 @@
 | `code-review` | ブランチ間・コミット間の差分をレビューする |
 | `create-pr-review` | PRを発行し、Copilot・Codexにレビューを依頼する |
 | `pr-description` | PR説明文を作成する |
+| `md-writing` | マークダウンの書式ルール |
 | `get-pr-comments` | PRのレビューコメントを取得する |
 | `fix-pr-comments` | PRのレビューコメントに対応してコミットする |
 
